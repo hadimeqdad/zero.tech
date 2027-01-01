@@ -1,0 +1,317 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Products | ZeroTech</title>
+
+  <meta name="description" content="Explore the ZeroTech collection of headphones, earbuds, chargers, power banks and smartwatches.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/styles.css">
+
+  <style>
+    body {
+      direction: ltr;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .language-switch {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 14px;
+      border: 1px solid #dce3ed;
+      border-radius: 10px;
+      color: #172b4d;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .language-switch:hover {
+      background: #eef5ff;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="container header-inner" aria-label="Main navigation">
+
+      <a href="./index.html" class="brand-mark">ZeroTech</a>
+
+      <ul class="nav-links">
+        <li><a href="./index.html" class="nav-link">Home</a></li>
+        <li><a href="./products.html" class="nav-link is-active">Products</a></li>
+        <li><a href="./about.html" class="nav-link">About Us</a></li>
+        <li><a href="./contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="header-actions">
+
+        <a href="../products.html" class="language-switch">فارسی</a>
+
+        <button type="button" class="icon-btn"
+          data-open-search aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/>
+            <path d="m21 21-4.3-4.3"/>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn"
+          data-open-cart aria-label="Shopping cart">
+          <svg viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-badge" data-cart-badge hidden></span>
+        </button>
+
+        <a href="https://t.me/zerotech_shop"
+          target="_blank" rel="noopener noreferrer"
+          class="icon-btn" aria-label="Telegram support">
+          <svg viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m22 2-7 20-4-9-9-4Z"/>
+            <path d="M22 2 11 13"/>
+          </svg>
+        </a>
+
+        <button type="button"
+          class="icon-btn mobile-menu-toggle"
+          data-menu-toggle aria-label="Open menu"
+          aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+
+      </div>
+    </nav>
+
+    <div class="mobile-nav" id="mobile-nav">
+      <ul class="mobile-nav-list">
+        <li><a href="./index.html" class="mobile-nav-link">Home</a></li>
+        <li><a href="./products.html" class="mobile-nav-link is-active">Products</a></li>
+        <li><a href="./about.html" class="mobile-nav-link">About Us</a></li>
+        <li><a href="./contact.html" class="mobile-nav-link">Contact</a></li>
+        <li><a href="../products.html" class="mobile-nav-link">فارسی</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Page Introduction -->
+    <section class="section-gray page-hero">
+      <div class="container">
+
+        <h1 class="display-xl">Our Products</h1>
+
+        <p class="body-lg">
+          Explore our carefully selected collection of audio,
+          charging and wearable technology, designed for modern life.
+        </p>
+
+      </div>
+    </section>
+
+    <!-- Product Catalog -->
+    <section class="section-white section-pad">
+
+      <div class="container">
+
+        <div class="catalog-toolbar">
+
+          <!-- Category Filters -->
+          <div class="filter-tabs" role="tablist"
+            aria-label="Product categories">
+
+            <button type="button"
+              class="filter-tab is-active"
+              data-filter-category="all">
+              All Products
+            </button>
+
+            <button type="button"
+              class="filter-tab"
+              data-filter-category="audio">
+              Headphones & Earbuds
+            </button>
+
+            <button type="button"
+              class="filter-tab"
+              data-filter-category="charger">
+              Chargers & Cables
+            </button>
+
+            <button type="button"
+              class="filter-tab"
+              data-filter-category="powerbank">
+              Power Banks
+            </button>
+
+            <button type="button"
+              class="filter-tab"
+              data-filter-category="watch">
+              Smartwatches
+            </button>
+
+          </div>
+
+          <!-- Search and Sorting -->
+          <div class="toolbar-controls">
+
+            <input
+              type="search"
+              id="catalog-search"
+              class="catalog-search-input"
+              placeholder="Search products..."
+              aria-label="Search products"
+            >
+
+            <select
+              id="catalog-sort"
+              class="catalog-sort-select"
+              aria-label="Sort products">
+
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+
+            </select>
+
+          </div>
+
+        </div>
+
+        <!-- Products are loaded by JavaScript -->
+        <div class="products-grid" id="catalog-grid">
+
+          <!-- Product cards will be generated here -->
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Consultation CTA -->
+    <section class="section-gray section-pad-lg cta-section">
+
+      <div class="container-narrow reveal">
+
+        <h2 class="headline-lg">
+          Need Help Choosing the Right Product?
+        </h2>
+
+        <p class="body-lg" style="margin-top:14px;">
+          Our team is ready to help you find the right product
+          for your needs.
+        </p>
+
+        <a
+          href="https://t.me/zerotech_shop"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary btn-primary-lg">
+
+          Chat with Us on Telegram
+
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+
+    <div class="container footer-inner">
+
+      <div class="footer-top">
+
+        <a href="./index.html" class="brand-mark">
+          ZeroTech
+        </a>
+
+        <ul class="footer-links">
+
+          <li>
+            <a href="./index.html" class="footer-link">Home</a>
+          </li>
+
+          <li>
+            <a href="./products.html"
+              class="footer-link is-active">
+              Products
+            </a>
+          </li>
+
+          <li>
+            <a href="./about.html" class="footer-link">About Us</a>
+          </li>
+
+          <li>
+            <a href="./contact.html" class="footer-link">Contact</a>
+          </li>
+
+          <li>
+            <a href="../products.html" class="footer-link">
+              فارسی
+            </a>
+          </li>
+
+          <li>
+            <a href="#privacy"
+              class="footer-link"
+              data-open-privacy>
+              Privacy Policy
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p>© 2027 ZeroTech. All rights reserved.</p>
+
+        <p>
+          Express Delivery · Direct Telegram Ordering
+        </p>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="../assets/js/catalog.js"></script>
+  <script src="../assets/js/app.js"></script>
+
+</body>
+</html>
